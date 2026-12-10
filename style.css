@@ -1,0 +1,62 @@
+body {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+button {
+    width: 200px;
+    height: 50px;
+    margin: 5px;
+    font-size: 18px;
+}
+#scoreBoard{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin-top:20px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+#menuButtons{
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 20px;
+
+}
+#choices {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+}
+.choiceButton {
+
+    width: 200px;
+
+    height: 70px;
+
+}
+#cocktailWord {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #555;
+
+}

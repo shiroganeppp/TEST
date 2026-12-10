@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カクテルクイズ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍸カクテルレシピクイズ</h1>
+
+    <h2 id="cocktailName" style="display:none;"></h2>
+<p id="cocktailWord"></p>
+    <p id="recipe">
+    </p>
+
+    <div id="choices"></div>
+
+    <h2 id="result"></h2>
+    <button id="showWordButton"
+        onclick="showWord()"
+        style="display:none;">
+    🍸 カクテル言葉を見る
+</button>
+    <hr>
+
+<div id="scoreBoard">
+
+    <span>✅正解 <span id="correctCount">0</span></span>
+
+    <span>❌不正解 <span id="wrongCount">0</span></span>
+
+    <span>📊正答率 <span id="accuracy">0</span>%</span>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<br><br>
+
+<div id="menuButtons">
+
+    <button onclick="nextQuestion()">
+        次の問題
+    </button>
+
+    <button onclick="resetScore()">
+        リセット
+    </button>
+
+</div>
